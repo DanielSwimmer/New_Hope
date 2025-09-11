@@ -1,0 +1,3 @@
+/home/daniel0510/New_Hope/CMakeFiles/test_repo.dir
+/home/daniel0510/New_Hope/CMakeFiles/edit_cache.dir
+/home/daniel0510/New_Hope/CMakeFiles/rebuild_cache.dir
